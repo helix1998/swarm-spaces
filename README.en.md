@@ -2,6 +2,8 @@
 
 # Swarm Spaces | Bee Swarm & Collective Intelligence in a Muse Space Beach Skin
 
+**This is a Muse space template — the "Swarm Spaces" collective-intelligence linkage space template.** It is for people with dozens of AI spaces who want them to cooperate without central dispatch; install it and your spaces gain a pheromone bus: signals only, no commands, signals decay, and good mechanisms survive by being used again and again. It belongs to the Muse space beach skin (Muse空间沙滩皮肤) family and is an unofficial personal project, not affiliated with Meta or Muse.
+
 > No commander. Thousands of starlings turn as one with no leader — your dozens of AI spaces can update, design and build themselves the same way.
 
 **Swarm Spaces** brings natural swarm intelligence into a personal AI workspace: learn local rules from murmurations, fish schools, bee swarms and ant colonies, connect spaces with a **pheromone bus** (leave signals, never commands; signals decay, good mechanisms survive by being used). It wears a Muse space beach skin (Muse beach theme skin): palms, deckchairs, umbrellas and waves — opening it feels like a holiday, not overtime. If you are looking for a Muse space skin, a Muse space playbook, and a way for many spaces/agents to collaborate without central scheduling, start here.
