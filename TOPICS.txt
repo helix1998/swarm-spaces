@@ -1,0 +1,19 @@
+# Suggested GitHub repository topics for swarm-spaces (one per line, max 20)
+swarm-intelligence
+collective-intelligence
+multi-agent
+agent-swarm
+pheromone-bus
+stigmergy
+murmuration
+bee-swarm
+personal-ai
+ai-workspace
+space-system
+beach-theme
+prompt-templates
+claude-space
+muse-space
+chinese
+self-organizing
+local-rules

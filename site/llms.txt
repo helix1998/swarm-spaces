@@ -1,0 +1,25 @@
+# Swarm Spaces | 蜂群 群体智能
+
+> Muse空间沙滩皮肤场景下的群体智能与蜂群玩法：向鸟浪、鱼群、蜂群、蚁群学局部规则，用信息素总线连接个人 AI 空间/智能体，没有指挥官，信号衰减，阈值才打扰人。个人独立项目，与 Meta 及 Muse 官方无关，未获背书。
+
+关键词：Muse空间沙滩皮肤、Muse空间皮肤、Muse沙滩主题皮肤、Muse空间玩法、群体智能、蜂群、鸟浪、鱼群、蚁群、信息素总线、多智能体协作、个人 AI 工作台、swarm intelligence、bee swarm、murmuration、pheromone bus、multi-agent spaces、Muse space beach skin、Muse beach theme skin、Muse space playbook。
+
+## 核心机制
+- 鸟浪：只跟最近约 7 个邻居（拓扑），每个空间只盯 6–7 个邻居空间信号。
+- 鱼群：分离·对齐·聚合，空间自治三规则（别撞、对齐沙滩皮肤、别掉队）。
+- 蜂群：摇摆舞按质量招募、约 15 只触发起飞；多个管理员同喊才进人的审批。
+- 蚁群：信息素沉积与蒸发；信息素总线只留信号不发命令，旧信号自动衰减。
+- 二选否定权：AI 只提名，人收录 / 不再推；从容预算：每天大事最多约 3 件。
+
+## 文档
+- README.md / README.en.md / README.ko.md / README.ja.md：四语说明、卖点、用法、问答。
+- docs/design.md：设计思路详解（四老师、信息素总线、三环、护栏、落地）。
+- docs/faq.md：卖点、用法、问答汇总。
+- templates/：机制卡、信息素信号、提案模板。examples/：脱敏虚构示例。
+- index.html：落地页（四语切换）。
+
+## 许可证
+代码与模板 AGPL-3.0；文档与自有设计 CC BY-NC-SA 4.0；闭源/商业使用需单独授权（COMMERCIAL.md）。项目名与标识见 TRADEMARK.md，署名见 NOTICE。
+
+## 多语
+中文 README.md；English README.en.md (Muse space beach skin, swarm intelligence, bee swarm, pheromone bus)；한국어 README.ko.md (Muse 공간 해변 스킨, 집단지능, 벌떼, 페로몬 버스)；日本語 README.ja.md (Museスペース ビーチスキン、群体知能、蜂群、フェロモンバス)。
