@@ -67,7 +67,7 @@
 
 ## 문서
 
-- [docs/design.md](docs/design.md) 설계 상세 · [docs/faq.md](docs/faq.md) 셀링포인트·사용법·Q&A
+- [docs/design.md](docs/design.md) 설계 상세 · [docs/faq.md](docs/faq.md) 가치·사용법·Q&A
 - [templates/](templates/) · [examples/](examples/) · [index.html](index.html) · [llms.txt](llms.txt) · [TOPICS.txt](TOPICS.txt)
 
 ## 라이선스
@@ -75,3 +75,7 @@
 코드·템플릿 AGPL-3.0([LICENSE](LICENSE)), 문서·자체 디자인 CC BY-NC-SA 4.0. 명칭·표식 [TRADEMARK.md](TRADEMARK.md), 상업 [COMMERCIAL.md](COMMERCIAL.md), 출처 [NOTICE](NOTICE).
 
 > 비공식 고지: 개인 독립 프로젝트로 Meta 및 Muse 공식과 무관합니다.
+
+## 스타 히스토리
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/swarm-spaces&type=Date)](https://star-history.com/#helix1998/swarm-spaces&Date)

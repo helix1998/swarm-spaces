@@ -68,7 +68,7 @@ Each rule ships with its medium, failure mode and mapping — see [docs/design.m
 ## Docs
 
 - [docs/design.md](docs/design.md) — design deep-dive (four teachers, pheromone bus, three loops, guardrails)
-- [docs/faq.md](docs/faq.md) — selling points, usage, Q&A
+- [docs/faq.md](docs/faq.md) — value, usage, Q&A
 - [templates/](templates/) · [examples/](examples/) · [index.html](index.html) landing page · [llms.txt](llms.txt) · [TOPICS.txt](TOPICS.txt)
 
 ## Licence
@@ -76,3 +76,7 @@ Each rule ships with its medium, failure mode and mapping — see [docs/design.m
 Code and templates AGPL-3.0 ([LICENSE](LICENSE)); documentation and original design CC BY-NC-SA 4.0. Names and marks: [TRADEMARK.md](TRADEMARK.md). Commercial use: [COMMERCIAL.md](COMMERCIAL.md). Attribution: [NOTICE](NOTICE).
 
 > Unofficial notice: independent personal project, not affiliated with or endorsed by Meta or Muse.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/swarm-spaces&type=Date)](https://star-history.com/#helix1998/swarm-spaces&Date)

@@ -12,9 +12,9 @@
 - 二选否定权：AI 只提名，人收录 / 不再推；从容预算：每天大事最多约 3 件。
 
 ## 文档
-- README.md / README.en.md / README.ko.md / README.ja.md：四语说明、卖点、用法、问答。
+- README.md / README.en.md / README.ko.md / README.ja.md：四语说明、价值、用法、问答。
 - docs/design.md：设计思路详解（四老师、信息素总线、三环、护栏、落地）。
-- docs/faq.md：卖点、用法、问答汇总。
+- docs/faq.md：价值、用法、问答汇总。
 - templates/：机制卡、信息素信号、提案模板。examples/：脱敏虚构示例。
 - index.html：落地页（四语切换）。
 

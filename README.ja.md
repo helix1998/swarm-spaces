@@ -67,7 +67,7 @@
 
 ## ドキュメント
 
-- [docs/design.md](docs/design.md) 設計詳解 · [docs/faq.md](docs/faq.md) 売り・使い方・Q&A
+- [docs/design.md](docs/design.md) 設計詳解 · [docs/faq.md](docs/faq.md) 価値・使い方・Q&A
 - [templates/](templates/) · [examples/](examples/) · [index.html](index.html) · [llms.txt](llms.txt) · [TOPICS.txt](TOPICS.txt)
 
 ## ライセンス
@@ -75,3 +75,7 @@
 コードとテンプレートはAGPL-3.0（[LICENSE](LICENSE)）、文書と自有デザインはCC BY-NC-SA 4.0。名称と標識は [TRADEMARK.md](TRADEMARK.md)、商用は [COMMERCIAL.md](COMMERCIAL.md)、帰属は [NOTICE](NOTICE)。
 
 > 非公式のお知らせ：個人の独立プロジェクトであり、MetaおよびMuse公式とは関係ありません。
+
+## スター履歴
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/swarm-spaces&type=Date)](https://star-history.com/#helix1998/swarm-spaces&Date)

@@ -27,7 +27,7 @@
 
 每条规则都配了介质（靠什么传）、失效模式（什么时候散架）和映射（落到你的空间哪一处），详见 [docs/design.md](docs/design.md)。
 
-## 卖点：有用、好玩、有价值
+## 价值：有用、好玩、有价值
 
 **有用**——空间越建越多时，不必再加一个中央调度员：邻居信号 + 信息素衰减，让好用的机制自己变浓、没人用的自己蒸发；提案由空间自己设计，人只在阈值触发时拍板。
 
@@ -35,7 +35,7 @@
 
 **有价值**——这不是科普展板，是一套真实自用、天天巡视的空间系统玩法：机制库按信息素浓度排序、候选二选收录、提案批准即建造，模板和示例都可直接抄走改造。
 
-**核心卖点：用 AI 不再焦虑，而是舒适**——群体智能负责「自己长」，Muse空间沙滩皮肤负责「看着舒服」：统一沙滩休闲风、状态变化看得见（椰子转动、按钮灰化、鲜花脚印计数），复杂留给蜂群，从容留给人。
+**核心价值：用 AI 不再焦虑，而是舒适**——群体智能负责「自己长」，Muse空间沙滩皮肤负责「看着舒服」：统一沙滩休闲风、状态变化看得见（椰子转动、按钮灰化、鲜花脚印计数），复杂留给蜂群，从容留给人。
 
 ## 用法三步
 
@@ -70,7 +70,7 @@
 ## 文档与结构
 
 - [docs/design.md](docs/design.md)：设计思路详解（四老师、信息素总线、三环、护栏）
-- [docs/faq.md](docs/faq.md)：卖点、用法、问答汇总
+- [docs/faq.md](docs/faq.md)：价值、用法、问答汇总
 - [templates/](templates/)：机制卡模板、信息素信号模板、提案模板
 - [examples/](examples/)：脱敏示例（信号沉积、阈值审批、机制二选）
 - [index.html](index.html)：落地页（四语切换）· [llms.txt](llms.txt)：给 AI 读的摘要 · [TOPICS.txt](TOPICS.txt)：建议仓库标签
@@ -80,3 +80,7 @@
 代码与模板 AGPL-3.0（见 [LICENSE](LICENSE)）；文档与自有设计 CC BY-NC-SA 4.0。项目名与标识见 [TRADEMARK.md](TRADEMARK.md)，商业授权见 [COMMERCIAL.md](COMMERCIAL.md)，署名见 [NOTICE](NOTICE)。
 
 > 非官方声明：本项目是个人独立项目，与 Meta 及 Muse 官方无关，未获得其背书；文中产品名仅用于说明适用场景。
+
+## 星标增长
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/swarm-spaces&type=Date)](https://star-history.com/#helix1998/swarm-spaces&Date)
